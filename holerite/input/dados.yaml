@@ -1,0 +1,87 @@
+# Dados de exemplo — reproduz os holerites de Março a Maio/2026 com ajuste ao alvo.
+
+empresa:
+  nome: "BUON LAVORO LTDA"
+  cnpj: "63.698.200/0001-80"
+  cc: "RESIDÊNCIA"
+
+funcionario:
+  codigo: 1
+  nome: "DENIVALDA MANGUEIRA DA SILVA"
+  cargo: "GOVERNANTA DE RESIDENCIA"
+  cbo: "513105"
+  departamento: 1
+  filial: 1
+  admissao: "2025-04-10"
+  salario_base: 12591.80
+  tipo: "Mensalista"
+
+dependentes_irrf: 1
+regime_irrf: "2025"   # "2026" (padrão oficial) ou "2025" (tabela antiga)
+
+output: "output/holerites.pdf"
+
+meses:
+  # ============================================================
+  # Março/2026 — alvo R$ 18.430,92
+  # ============================================================
+  - mes: 3
+    ano: 2026
+    dias_normais: 30
+    horas_extras:
+      - tipo: "100"
+        horas_str: "31:00"
+        horas: 31.0
+      - tipo: "80"
+        horas_str: "23:25"
+        horas: 23.4167
+      - tipo: "noturna_60"
+        horas_str: "2:00"
+        horas: 2.0
+      - tipo: "noturna_80"
+        horas_str: "1:00"
+        horas: 1.0
+      - tipo: "adicional_noturno_30"
+        horas_str: "3:00"
+        horas: 3.0
+    adicional_viagem:
+      horas_str: "60:00"
+      horas: 60.0
+    desconto_adiantamento: 1836.72
+    total_vencimentos_alvo: 18430.92
+    tolerancia_vencimentos: 100.00
+    rubrica_ajuste: auto
+
+  # ============================================================
+  # Abril/2026 — alvo R$ 16.268,34
+  # ============================================================
+  - mes: 4
+    ano: 2026
+    dias_normais: 30
+    horas_extras:
+      - tipo: "100"
+        horas_str: "29:00"
+        horas: 29.0
+      - tipo: "80"
+        horas_str: "15:30"
+        horas: 15.5
+    desconto_adiantamento: 1836.72
+    contribuicao_assistencial: 50.00
+    total_vencimentos_alvo: 16268.34
+    tolerancia_vencimentos: 100.00
+    rubrica_ajuste: auto
+
+  # ============================================================
+  # Maio/2026 — alvo R$ 14.370,74
+  # ============================================================
+  - mes: 5
+    ano: 2026
+    dias_normais: 30
+    horas_extras:
+      - tipo: "100"
+        horas_str: "11:40"
+        horas: 11.6667
+    desconto_adiantamento: 1836.72
+    total_vencimentos_alvo: 14370.74
+    tolerancia_vencimentos: 100.00
+    rubrica_ajuste: auto

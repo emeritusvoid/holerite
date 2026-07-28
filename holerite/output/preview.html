@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Preview do Holerite</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f3f4f6;
+      color: #111827;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 18px;
+      background: #ffffff;
+      border-bottom: 1px solid #d1d5db;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
+    h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .button {
+      display: inline-block;
+      padding: 8px 12px;
+      border-radius: 6px;
+      background: #111827;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13px;
+      line-height: 1;
+    }
+    .button.secondary { background: #4b5563; }
+    main {
+      height: calc(100vh - 57px);
+      padding: 16px;
+      box-sizing: border-box;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      background: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Preview do Holerite</h1>
+    <div class="actions">
+      <a class="button" href="/output/holerites.pdf" target="_blank">Abrir PDF</a>
+      
+    </div>
+  </header>
+  <main>
+    <iframe src="/output/holerites.pdf" title="PDF do holerite"></iframe>
+  </main>
+</body>
+</html>
